@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer updated.**
+> 84000 is retiring its public data repositories on GitHub. The files here stay available to read and clone under the licence stated below, but they do not include recent translations or revisions.
+>
+> **For current, complete data** (TEI-XML and JSON translations, glossaries, translation memory, alignments and catalogue metadata), set up a data partnership:
+> **[global.84000.co/developers/data-partnerships](https://global.84000.co/developers/data-partnerships#github)**
+
 # all-data
 A conglomerate of 4 other data-* repos (as submodules)
 
